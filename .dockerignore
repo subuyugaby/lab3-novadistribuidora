@@ -1,0 +1,13 @@
+.env
+.git
+.venv
+datos
+ejemplos
+evidencia
+*.pdf
+politicas.md
+catalogo_problemas.md
+__pycache__
+.pytest_cache
+mlruns
+mlartifacts

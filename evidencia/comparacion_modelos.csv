@@ -1,0 +1,4 @@
+modelo,estado,lineas,total,fecha_entrega,motivos_revision,pendientes,sustituciones,pedido_exacto,mensaje_coherente,latencia_p50_s,latencia_p95_s,latencia_media_s,costo_total_usd,costo_por_pedido_usd,tokens_entrada_medio,tokens_salida_medio,errores,run_id
+openai/gpt-4.1-mini,0.9623,0.9623,0.9623,0.9906,0.9434,0.9434,1.0,0.9434,1.0,2.29,3.829,2.414,0.069004,0.000651,2702.0,87.1,0,ad542cce50d94bad993136e1eb368846
+google/gemini-2.5-flash-lite,0.9057,0.8774,0.8774,1.0,0.8868,0.8868,0.9906,0.8679,1.0,1.768,3.072,1.922,0.010718,0.000101,2927.9,119.1,0,641d86f1022b4d33abfe8e0b308e329e
+anthropic/claude-haiku-5.5,0.9906,0.9906,0.9906,1.0,0.9906,0.9906,1.0,0.9906,1.0,1.809,2.399,1.838,0.061548,0.000581,4826.2,196.0,0,3cdccd1c088d4a4ea24e61e08a4d895e

@@ -1,0 +1,21 @@
+# Credenciales
+.env
+
+# Datos publicados (no forman parte del repositorio)
+datos/
+ejemplos/
+politicas.md
+catalogo_problemas.md
+*.pdf
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# MLflow local
+mlruns/
+mlartifacts/
+mlflow.db
+.DS_Store
